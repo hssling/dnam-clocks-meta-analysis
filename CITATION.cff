@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, data, or manuscript, please cite as below."
+title: "Human interventions and DNA-methylation ageing clocks: a Path-C systematic review and meta-analysis under strict honesty constraints"
+authors:
+  - family-names: "Siddalingaiah"
+    given-names: "H S"
+    name-particle: "Dr"
+    email: "hssling@gmail.com"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "D"
+    given-names: "Chandrakala"
+    name-particle: "Dr"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "1.0-submission"
+date-released: "2026-05-18"
+repository-code: "https://github.com/hssling/dnam-clocks-meta-analysis"
+url: "https://github.com/hssling/dnam-clocks-meta-analysis"
+license: MIT
+keywords:
+  - DNA methylation
+  - epigenetic clock
+  - DunedinPACE
+  - meta-analysis
+  - systematic review
+  - biomarker
+  - GRADE
+  - PRISMA 2020
+abstract: >
+  Systematic review and Path-C meta-analysis of human intervention studies
+  reporting DNA-methylation ageing-clock outcomes. Quantitative pooling was
+  possible only for DunedinPACE (k=3, pooled DerSimonian-Laird mu = -0.009,
+  95% CI [-0.112, 0.094], I^2 = 79%; GRADE Very Low). All other clocks
+  failed the k>=3 pooling gate. Pipeline, data, and IJMR submission bundle
+  released under MIT (code) and CC-BY-4.0 (data + manuscript).
